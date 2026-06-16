@@ -1,0 +1,55 @@
+body {
+    background-color: #f4f4f9;
+    padding: 20px;
+    margin: 0;
+}
+
+.countries-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.country-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.country-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+.card-image img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-bottom: 1px solid;
+}
+
+
+.card-content {
+    padding: 24px;
+}
+
+.card-title {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+
+.card-info p {
+    font-size: 18px;
+    color: #555555;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.card-info strong {
+    color: #000000;
+    font-size: 18px;
+}
